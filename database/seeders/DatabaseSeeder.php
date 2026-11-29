@@ -241,5 +241,7 @@ Staff: fittings and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
